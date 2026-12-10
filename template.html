@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}" dir="{{DIR}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta property="og:title" content="{{OG_TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta name="robots" content="{{ROBOTS}}">
+<meta name="generator" content="Creations Toolkit engine {{ENGINE_VERSION}}">
+<style>
+{{FONTS}}
+{{CSS}}
+</style>
+</head>
+<body>
+<noscript><p class="noscript">{{NOSCRIPT}}</p></noscript>
+<div id="app"></div>
+<!-- ===== TOOL DATA: every user-facing string lives here. Edit content here, never in the engine below. ===== -->
+<script type="application/json" id="tool-data">
+{{DATA}}
+</script>
+<!-- ===== ENGINE {{ENGINE_VERSION}}: shared by every tool. Do not edit per tool. ===== -->
+<script>
+{{ENGINE}}
+</script>
+</body>
+</html>

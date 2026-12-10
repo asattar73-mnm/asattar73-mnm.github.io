@@ -1,0 +1,1266 @@
+{
+ "meta": {
+  "id": "quadflow",
+  "name": {
+   "en": "QuadFlow"
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "dataVersion": "1.1.0",
+  "pageTitle": {
+   "en": "QuadFlow | Dr. A. Sattar Amri"
+  },
+  "ogTitle": {
+   "en": "QuadFlow: keep students on the productive task, support them when they get stuck"
+  },
+  "pageDescription": {
+   "en": "QuadFlow is a lesson checklist in four stages (Learning Agreement, Learning Support, Learning Product and Learning Assessment) standing on the social learning environment. Tick what your lesson has and get your top three priorities."
+  }
+ },
+ "links": {
+  "youtube": "https://www.youtube.com/@TeachersLighthouseTV",
+  "card": "https://asattar73-mnm.github.io/links/"
+ },
+ "hero": {
+  "brandline": {
+   "en": "QuadFlow"
+  },
+  "byline": {
+   "en": "· by Dr. A. Sattar Amri"
+  },
+  "headline": {
+   "en": "Four stages. One flow: {learning}."
+  },
+  "lead": {
+   "en": "Open with the task, keep students on it, and support or challenge them only when the evidence calls for it. QuadFlow runs a lesson in four stages, from an objective elicited with the students to a product that proves the learning. Underneath sits the ground: a class where students are safe to try and learn together. Tick what your lesson already has and see where the flow breaks."
+  },
+  "lettersLabel": {
+   "en": "The four stages"
+  },
+  "pdf": "quadflow-checklist.pdf"
+ },
+ "overview": [
+  {
+   "type": "cards",
+   "title": {
+    "en": "The four stages"
+   },
+   "intro": {
+    "en": "Students meet the task first, work out what they will learn, spend most of the lesson on the product, get support or challenge only when the evidence calls for it, and are assessed through what they make. The success criteria are the compass; the objective is the lighthouse."
+   }
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "How a QuadFlow lesson runs"
+   },
+   "intro": {
+    "en": "A stuck point is the evidence that support is needed. The student moves to an enabler (a question, a hint, micro-teaching or an enabling activity), then goes straight back to the task and uses what they learned there. Students who are ready get a challenge that deepens the same task."
+   },
+   "blockTitle": {
+    "en": "The Transitional model: the target"
+   },
+   "ariaLabel": {
+    "en": "Learning Agreement, then Learning Product and Learning Support back and forth, then Learning Assessment"
+   },
+   "steps": [
+    "Agreement",
+    "Product ⇄ Support",
+    "Assessment"
+   ],
+   "body": {
+    "en": "The Linear model (teach first, task later) can help a newer teacher start, but it has less impact: it teaches what some students already know and runs out of time before the product is finished. Six look-fors test the Transitional flow directly, and your results show how many are in place."
+   }
+  },
+  {
+   "type": "note",
+   "title": {
+    "en": "Running through every stage"
+   },
+   "blockTitle": {
+    "en": "Manage throughout, and weave through"
+   },
+   "body": {
+    "en": "Manage time, pace, activity (task, time, strategy: individual, pair, group), response and attention throughout. Grow the 4C skills (critical thinking, communication, collaboration, creativity) inside the task, never as a separate activity. Climate, routines and social emotional learning sit in the ground, the same five practices as in QuadLens."
+   }
+  },
+  {
+   "type": "table",
+   "title": {
+    "en": "Three ways to use it"
+   },
+   "intro": {
+    "en": "The same twenty-three look-fors work for your own plan, a lesson you observe, and a lesson you have taught. The ground is ticked beside them, never inside the score."
+   },
+   "blockTitle": {
+    "en": "Plan, observe, reflect"
+   },
+   "rows": [
+    {
+     "label": {
+      "en": "Plan"
+     },
+     "text": {
+      "en": "Tick against tomorrow's plan. Anything you can't tick is a change to make before you teach."
+     }
+    },
+    {
+     "label": {
+      "en": "Observe"
+     },
+     "text": {
+      "en": "Leaders and coaches: tick during or after a lesson visit, then talk through the top three priorities with the teacher. Pair it with QuadLens for the observation itself."
+     }
+    },
+    {
+     "label": {
+      "en": "Reflect"
+     },
+     "text": {
+      "en": "Tick after you teach, using the products as evidence, and take one step to strengthen next lesson."
+     }
+    }
+   ]
+  }
+ ],
+ "checklist": {
+  "title": {
+   "en": "The QuadFlow lesson checklist"
+  },
+  "intro": {
+   "en": "Twenty-three look-fors in the four stages, plus the five ground practices. Tick what is true for one lesson, then press Show my results. When planning, tick what the plan shows; when reflecting, tick only what happened."
+  },
+  "pdfLink": {
+   "en": "Prefer paper? Download the printable checklist."
+  },
+  "panelTitle": {
+   "en": "Your lesson flow so far"
+  }
+ },
+ "sections": [
+  {
+   "id": "AG",
+   "letter": "1",
+   "name": {
+    "en": "Learning Agreement"
+   },
+   "question": {
+    "en": "Do students know what they will learn and what success looks like?"
+   },
+   "overview": {
+    "kicker": {
+     "en": "Stage 1 · LO elicited · SC · KV · journey map"
+    },
+    "points": [
+     {
+      "en": "Objective elicited from the task or starter"
+     },
+     {
+      "en": "Success criteria linked to the product"
+     },
+     {
+      "en": "Key vocabulary elicited in context"
+     },
+     {
+      "en": "Prior knowledge that shows each student's gap"
+     }
+    ]
+   },
+   "readings": {
+    "none": {
+     "en": "Students start without an agreement. Elicit the objective from the task and give two yes/no success criteria before anything else."
+    },
+    "low": {
+     "en": "Students get a topic, but not a clear target. Elicit the objective with guiding questions and link the criteria to the product."
+    },
+    "mid": {
+     "en": "The agreement mostly holds. Add the missing piece so every student starts the task knowing what, how and by when."
+    },
+    "full": {
+     "en": "Students know what they will learn, what success looks like and what the task asks of them."
+    }
+   },
+   "criteria": [
+    {
+     "id": "a1",
+     "weight": 3,
+     "text": {
+      "en": "The objective is elicited, not displayed: from the starter or the main productive task, students move from the theme to the objective through the teacher's guiding questions."
+     },
+     "fix": {
+      "en": "Arrive with the objective from the curriculum, but don't show it. Open with the task (\"Our task today is...\") or a short anecdote, ask \"What is this about? What will we need to learn to do it?\", and tighten their answers step by step until the class reaches the objective. Then write it in their words."
+     },
+     "why": {
+      "en": "Students aim better when they understand where they are going, and an objective they worked out is one they understand.",
+      "cite": [
+       "hattie2007"
+      ]
+     }
+    },
+    {
+     "id": "a2",
+     "weight": 3,
+     "text": {
+      "en": "Success criteria are linked to the quality of the product and used for feedback; as students are trained, they build the criteria with the teacher."
+     },
+     "fix": {
+      "en": "Start by giving the criteria and, with two sample products, show how each one separates stronger work from weaker. Use them in every piece of feedback. Over the term, hand more of the writing to students until they build the criteria with you."
+     },
+     "why": {
+      "en": "Students can only close the gap to good work once they hold a clear picture of what good work is; students who read a model and generated the criteria themselves wrote better.",
+      "cite": [
+       "sadler1989",
+       "andrade2010"
+      ]
+     }
+    },
+    {
+     "id": "a3",
+     "weight": 1,
+     "text": {
+      "en": "Key vocabulary that would block the product is introduced in context, and students work out each meaning from clues the teacher provides; meanings are elicited, never handed over."
+     },
+     "fix": {
+      "en": "Pick the three to five words the product can't be done without. Present each in a sentence or an image that gives a clue, ask students what it must mean, and confirm only after they have tried. Put the words on the task sheet so the product has to use them."
+     },
+     "why": {
+      "en": "Information that students generate themselves is remembered better than information they only read.",
+      "cite": [
+       "bertsch2007"
+      ]
+     }
+    },
+    {
+     "id": "a4",
+     "weight": 2,
+     "text": {
+      "en": "Students can see the lesson journey map: the task, the product, how they will work (alone, in pairs or in groups) and the time each part takes."
+     },
+     "fix": {
+      "en": "Post the journey map as one strip on the board: task, enabling activities if needed, product, check against the criteria, each with a clock time. Point to it at every transition."
+     },
+     "why": {
+      "en": "\"Where am I going?\" is the first question students need answered before they can work toward it.",
+      "cite": [
+       "hattie2007"
+      ]
+     }
+    },
+    {
+     "id": "a5",
+     "weight": 2,
+     "text": {
+      "en": "The starter activates prior knowledge and shows each student's gap, and the teacher uses it to plan who needs support and who needs challenge."
+     },
+     "fix": {
+      "en": "Open with two quick retrieval questions on mini whiteboards. Note who is secure, who is partly there and who has a gap. Ready students start the task, the others get an enabling activity, and the most secure get a challenge."
+     },
+     "why": {
+      "en": "Teaching improves when it responds to evidence of what students actually understand; a short review of earlier learning at the start makes recall fluent.",
+      "cite": [
+       "black1998",
+       "rosenshine2012"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "SU",
+   "letter": "2",
+   "name": {
+    "en": "Learning Support"
+   },
+   "question": {
+    "en": "Does every student get the support or the challenge they need, and only when they need it?"
+   },
+   "overview": {
+    "kicker": {
+     "en": "Stage 2 · EEA · ET, when stuck"
+    },
+    "points": [
+     {
+      "en": "Enablers at the stuck point: questions, hints, micro-teaching"
+     },
+     {
+      "en": "Short explicit teaching for those with the gap"
+     },
+     {
+      "en": "Peers and models to help themselves"
+     },
+     {
+      "en": "Challenge that deepens the task for those who are ready"
+     }
+    ]
+   },
+   "readings": {
+    "none": {
+     "en": "There's no plan for the moments students get stuck. List the two or three likely stuck points and prepare one enabler for each."
+    },
+    "low": {
+     "en": "Support is mostly whole-class and up front. Move it to the stuck point and give it only to the students who need it."
+    },
+    "mid": {
+     "en": "Support usually lands at the right moment. Close the remaining gap: send every student straight back to the task, and give the ready ones a challenge."
+    },
+    "full": {
+     "en": "Support and challenge arrive when the evidence calls for them, for the students who need them, and send everyone straight back to the product."
+    }
+   },
+   "criteria": [
+    {
+     "id": "s1",
+     "weight": 3,
+     "text": {
+      "en": "Likely stuck points are predicted in the plan, each with an enabler ready: guiding questions, hints, micro-teaching or a structured enabling activity."
+     },
+     "fix": {
+      "en": "List the two or three places students are most likely to get stuck. For each, prepare the lightest enabler that will work: a guiding question or hint first, micro-teaching or a structured enabling activity when they need more."
+     },
+     "why": {
+      "en": "Starting with the task before any teaching helps students learn when the teaching that follows is built on what they tried and where they got stuck; support works best when it is given to the students who need it, when they need it.",
+      "cite": [
+       "loibl2017",
+       "vandepol2010"
+      ]
+     }
+    },
+    {
+     "id": "s2",
+     "weight": 2,
+     "text": {
+      "en": "Support starts at the stuck point and is justified by evidence in the student's work; nothing students already know is re-taught."
+     },
+     "fix": {
+      "en": "Cut the whole-class re-teach. Watch the first minutes of the task, ask stuck students to show you where they are, and support only them."
+     },
+     "why": {
+      "en": "Support that helps novices can lose its value, or get in the way, for students who already know the material.",
+      "cite": [
+       "kalyuga2003"
+      ]
+     },
+     "tags": [
+      "flow"
+     ]
+    },
+    {
+     "id": "s3",
+     "weight": 2,
+     "text": {
+      "en": "Explicit teaching is short and discussion-based, for the students with the gap only; the rest carry on with the task."
+     },
+     "fix": {
+      "en": "When three or more students hit the same stuck point, call them to one table for five minutes or less: show the step, ask them to explain it back, then send them to the task."
+     },
+     "why": {
+      "en": "Effective teachers taught small amounts at a time, checked understanding and retaught where needed.",
+      "cite": [
+       "rosenshine2012"
+      ]
+     }
+    },
+    {
+     "id": "s4",
+     "weight": 1,
+     "text": {
+      "en": "Models and short videos are there for students to help themselves, and a worked example comes only after a real attempt."
+     },
+     "fix": {
+      "en": "Put one model and one short video where students can reach them without asking you. Keep the worked example back until a student has tried the hard part."
+     },
+     "why": {
+      "en": "Students who try a problem before instruction understand the explanation more deeply when it comes.",
+      "cite": [
+       "sinha2021",
+       "schwartz1998"
+      ]
+     }
+    },
+    {
+     "id": "s5",
+     "weight": 2,
+     "text": {
+      "en": "After support, students go straight back to the main productive task and show what they learned by using it there, in a new context."
+     },
+     "fix": {
+      "en": "End every support moment with \"Show me where this goes in your product\", and check that they use the new step in the task, not just repeat the enabling exercise."
+     },
+     "why": {
+      "en": "Knowledge only memorized can be repeated but not used; meaningful learning is what lets students transfer it to a new problem.",
+      "cite": [
+       "mayer2002"
+      ]
+     },
+     "tags": [
+      "flow"
+     ]
+    },
+    {
+     "id": "s6",
+     "weight": 1,
+     "text": {
+      "en": "High achievers help stuck peers think it through without doing the work for them; the peer understands, and the helper deepens their own understanding."
+     },
+     "fix": {
+      "en": "Name two or three students as step experts once they meet a criterion. Give them one rule: ask a question, don't give the answer."
+     },
+     "why": {
+      "en": "Peer tutors learn too, but mainly when they explain, ask questions and build knowledge, not when they just tell answers.",
+      "cite": [
+       "roscoe2007"
+      ]
+     }
+    },
+    {
+     "id": "s7",
+     "weight": 2,
+     "text": {
+      "en": "Students who are ready get a challenge that deepens the same task (a harder case, a justification, a new audience), not more of the same work."
+     },
+     "fix": {
+      "en": "Prepare one challenge card for each task: a harder case, a \"why\" to justify, or a version for a different audience. Give it to students who meet the criteria early."
+     },
+     "why": {
+      "en": "Differentiation helps most when it is built into the teaching itself; grouping students by level is not enough on its own.",
+      "cite": [
+       "deunk2018"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "PR",
+   "letter": "3",
+   "name": {
+    "en": "Learning Product"
+   },
+   "question": {
+    "en": "Are students spending most of the lesson on the productive task?"
+   },
+   "overview": {
+    "kicker": {
+     "en": "Stage 3 · task first → product"
+    },
+    "key": true,
+    "tag": {
+     "en": "Most of the lesson"
+    },
+    "points": [
+     {
+      "en": "The main productive task, from the start"
+     },
+     {
+      "en": "Prior knowledge + new learning, transferred"
+     },
+     {
+      "en": "Real-life, relevant, authentic audience"
+     },
+     {
+      "en": "Purposeful movement: task, criteria, support"
+     }
+    ]
+   },
+   "readings": {
+    "none": {
+     "en": "Students don't reach a productive task yet. Design one task that ends in a product, and open the lesson with it."
+    },
+    "low": {
+     "en": "The task arrives late or asks too little. Open the lesson with it and make it something students can't finish by copying."
+    },
+    "mid": {
+     "en": "Students spend real time on the task. Add the missing element so the product needs thinking and has a reader beyond you."
+    },
+    "full": {
+     "en": "Students spend most of the lesson making a product that combines old and new learning and needs real thinking."
+    }
+   },
+   "criteria": [
+    {
+     "id": "p1",
+     "weight": 3,
+     "text": {
+      "en": "The lesson starts with the main productive task, and students spend most of the lesson on it."
+     },
+     "fix": {
+      "en": "Show the task in the first five minutes (\"Our task today is...\"). Anything you meant to teach before it becomes an enabling activity for the students who need it."
+     },
+     "why": {
+      "en": "Explanations work better after students have met the problem they answer, because the task gives new learning a reason and a shape.",
+      "cite": [
+       "schwartz1998"
+      ]
+     },
+     "tags": [
+      "flow"
+     ]
+    },
+    {
+     "id": "p2",
+     "weight": 2,
+     "text": {
+      "en": "The task makes students combine prior knowledge with new learning to create a product."
+     },
+     "fix": {
+      "en": "Name both in the task instructions (\"Use last week's ... with today's ...\") so a student can't finish with only one of them."
+     },
+     "why": {
+      "en": "Knowledge only memorized can be repeated but not used; linking new learning to what students already know is what lets them apply it.",
+      "cite": [
+       "mayer2002"
+      ]
+     }
+    },
+    {
+     "id": "p3",
+     "weight": 1,
+     "text": {
+      "en": "The task is real-life and relevant to students' lives, with an authentic context and an audience beyond the teacher."
+     },
+     "fix": {
+      "en": "Give the task a real context and a named reader or user (a younger class, parents, the canteen manager), and tell students who will see the product."
+     },
+     "why": {
+      "en": "In grade 2 and 3 science, the more authentic the reading and writing (real texts, real purposes, real readers), the more students grew in it.",
+      "cite": [
+       "purcellgates2007"
+      ]
+     }
+    },
+    {
+     "id": "p4",
+     "weight": 2,
+     "text": {
+      "en": "The task needs critical thinking at an age-appropriate challenge, and it can't be done by copying."
+     },
+     "fix": {
+      "en": "Check there is no single answer to copy. Add a choice students must justify, or a problem with more than one route, pitched just above what they can do alone."
+     },
+     "why": {
+      "en": "Dialogue and real or situated problems were among the strategies that raised critical thinking across 341 effects.",
+      "cite": [
+       "abrami2015"
+      ]
+     }
+    },
+    {
+     "id": "p5",
+     "weight": 2,
+     "text": {
+      "en": "Students move with purpose between the task, the success criteria and support, then return to the task."
+     },
+     "fix": {
+      "en": "Before the task, show the three places students can go (criteria, support, model) and the signal for returning. Stop anyone who is wandering and ask: \"Where are you on the product?\""
+     },
+     "why": {
+      "en": "Purposeful movement keeps every step tied to the one task (Task Switching Dynamics); students who check their own progress against criteria regulate their learning better and need less rescue.",
+      "cite": [
+       "amri2024",
+       "panadero2017"
+      ]
+     },
+     "tags": [
+      "flow"
+     ]
+    },
+    {
+     "id": "p6",
+     "weight": 1,
+     "text": {
+      "en": "Students grow their 4C skills throughout the task, deliberately, and never as a separate activity."
+     },
+     "fix": {
+      "en": "Name the 4C skill the task grows most, notice it in how students work, and say it out loud when you see it (\"That disagreement just made your answer stronger\")."
+     },
+     "why": {
+      "en": "The 4Cs grow best when they are practiced deliberately inside the subject task, not taught as a separate add-on.",
+      "cite": [
+       "abrami2015"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "AS",
+   "letter": "4",
+   "name": {
+    "en": "Learning Assessment"
+   },
+   "question": {
+    "en": "Does the product show what students have learned?"
+   },
+   "overview": {
+    "kicker": {
+     "en": "Stage 4 · SC · Feedback"
+    },
+    "points": [
+     {
+      "en": "Criteria as the compass, objective as the lighthouse"
+     },
+     {
+      "en": "Teacher-guided, then peer, then self"
+     },
+     {
+      "en": "Criteria-based feedback acted on"
+     },
+     {
+      "en": "The product as visible evidence"
+     }
+    ]
+   },
+   "readings": {
+    "none": {
+     "en": "The product isn't used as evidence yet. Plan one mid-task stop where students check their work against a success criterion."
+    },
+    "low": {
+     "en": "Assessment happens at the end, if at all. Move it into the work so students can still improve the product."
+    },
+    "mid": {
+     "en": "Students use the criteria on their product. Close the loop: finish the product in the lesson and carry today's stuck points into tomorrow."
+    },
+    "full": {
+     "en": "The criteria guide the work like a compass, the product is judged against them while there's still time to improve it, and it shapes the next lesson."
+    }
+   },
+   "criteria": [
+    {
+     "id": "e1",
+     "weight": 3,
+     "text": {
+      "en": "While students work, the success criteria guide them like a compass; when the product is finished, they assess it against each criterion in turn, always linked back to the objective."
+     },
+     "fix": {
+      "en": "Plan one stop mid-task where students check the product against the criteria. At the end, they take the criteria one by one, mark each \"met\" or \"not yet\", and say what the product shows about the objective."
+     },
+     "why": {
+      "en": "Assessment helps learning when students compare their work with a clear standard and see the gap.",
+      "cite": [
+       "sadler1989",
+       "hattie2007"
+      ]
+     }
+    },
+    {
+     "id": "e2",
+     "weight": 2,
+     "text": {
+      "en": "Over time, assessment moves from teacher-guided to peer to self, using the same success criteria."
+     },
+     "fix": {
+      "en": "Start by assessing one product with the class against the criteria. Next, pairs assess each other's; then students assess their own, with you checking."
+     },
+     "why": {
+      "en": "Across 54 studies, peer assessment raised academic performance, and self-assessment improved students' self-regulated learning.",
+      "cite": [
+       "double2020",
+       "panadero2017"
+      ]
+     }
+    },
+    {
+     "id": "e3",
+     "weight": 2,
+     "text": {
+      "en": "Feedback is based on the success criteria: what worked well, what needs reconsidering and a strategy for doing it; students act on it to refine the product, in class or at home."
+     },
+     "fix": {
+      "en": "Give feedback in three parts against one criterion: what works, what to reconsider, and how. Leave five minutes for students to make the change and highlight it; what isn't finished becomes homework."
+     },
+     "why": {
+      "en": "Feedback helped learning most when it carried more information about the task and how to improve it.",
+      "cite": [
+       "wisniewski2020",
+       "hattie2007"
+      ]
+     }
+    },
+    {
+     "id": "e4",
+     "weight": 2,
+     "text": {
+      "en": "Most students complete, within the lesson, a learning product that meets the success criteria: visible evidence that learning has transferred to a new context."
+     },
+     "fix": {
+      "en": "Count the products that meet the criteria at the end of every lesson this week. If most don't, shorten the whole-class input, never the task."
+     },
+     "why": {
+      "en": "Students learn more deeply when the activity makes them produce something that organizes what they are learning.",
+      "cite": [
+       "fiorella2016"
+      ]
+     },
+     "tags": [
+      "flow"
+     ]
+    },
+    {
+     "id": "e5",
+     "weight": 1,
+     "text": {
+      "en": "Today's stuck points and products shape the next lesson, so each lesson links back to the one before and forward to the one after."
+     },
+     "fix": {
+      "en": "Keep a tally of stuck points during the lesson. Open the next lesson with the most common one, and link it to where the unit is heading."
+     },
+     "why": {
+      "en": "Assessment only becomes formative when its evidence is used to change the teaching; a short daily review links lessons together.",
+      "cite": [
+       "black1998",
+       "rosenshine2012"
+      ]
+     },
+     "tags": [
+      "flow"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "letter": "G",
+   "ground": true,
+   "name": {
+    "en": "Social learning environment"
+   },
+   "question": {
+    "en": "Is every student safe to try, and able to learn with others?"
+   },
+   "overview": {
+    "kicker": {
+     "en": "The ground · what the four stages stand on"
+    },
+    "points": [
+     {
+      "en": "Safe to try: mistakes are information and stuck is normal"
+     },
+     {
+      "en": "Belonging, with humor that is shared, never at a student's expense"
+     },
+     {
+      "en": "A class code and routines the students run themselves"
+     },
+     {
+      "en": "Talk norms and SEL: listen, build on, disagree with the idea"
+     },
+     {
+      "en": "Digital citizenship: useful, ethical and safe use of technology and AI"
+     }
+    ]
+   },
+   "readings": {
+    "none": {
+     "en": "The ground isn't holding learning up yet. Start with safety: make it normal to be wrong and to be stuck."
+    },
+    "low": {
+     "en": "Parts of the ground are there, but gaps will undermine even a well-planned lesson. Close the one below first."
+    },
+    "mid": {
+     "en": "Most of the ground is in place. One gap is left before it's fully conducive."
+    },
+    "full": {
+     "en": "The ground is conducive: students are safe, they belong and they run the norms themselves. Now judge the lesson by the four stages."
+    }
+   },
+   "dependsOn": {
+    "s6": "g4",
+    "p5": "g3",
+    "s2": "g1"
+   },
+   "criteria": [
+    {
+     "id": "g1",
+     "weight": 3,
+     "short": {
+      "en": "Safe to try"
+     },
+     "text": {
+      "en": "Students answer, guess and show unfinished work without fear, and when stuck they use the class help routine without being told."
+     },
+     "fix": {
+      "en": "Next lesson, when the first wrong answer comes, thank the student and use it: \"What led to this? Who sees it differently?\" Post a three-step help routine (re-read, ask a partner, then signal me) and point to it the first time someone is stuck."
+     },
+     "why": {
+      "en": "Where students see errors as part of learning, they react to their own mistakes in more useful ways.",
+      "cite": [
+       "steuer2013"
+      ]
+     }
+    },
+    {
+     "id": "g2",
+     "weight": 2,
+     "short": {
+      "en": "Belonging"
+     },
+     "text": {
+      "en": "Every student is known by name and has a real part in the work, and the humor in the room is shared, never at a student's expense."
+     },
+     "fix": {
+      "en": "Before the next lesson, name the three students you heard least from and give each a real role in the main task. Greet students by name at the door. Keep humor about the content or about yourself, never about a student."
+     },
+     "why": {
+      "en": "Students who feel accepted and respected in class tend to be more motivated; humor helps only when students find it appropriate, and humor that targets students damages trust.",
+      "cite": [
+       "goodenow1993",
+       "korpershoek2020",
+       "banas2011"
+      ]
+     }
+    },
+    {
+     "id": "g3",
+     "weight": 3,
+     "short": {
+      "en": "Class code and routines"
+     },
+     "text": {
+      "en": "Students keep to a class code they helped agree, and routines keep transitions short, so most of the lesson goes to the productive task."
+     },
+     "fix": {
+      "en": "This week, agree three behaviors for learning with the class and post them in the students' words. Teach one signal for \"stop and look\" and one for moving into groups, then time the next transition and aim to halve it. Deal with low-level disruption by a quiet word, and send the student straight back to the task."
+     },
+     "why": {
+      "en": "Classroom management programs give small positive gains in behavior, social-emotional development, motivation and achievement.",
+      "cite": [
+       "korpershoek2016"
+      ]
+     }
+    },
+    {
+     "id": "g4",
+     "weight": 2,
+     "short": {
+      "en": "How we work together"
+     },
+     "text": {
+      "en": "Students listen, build on each other's ideas and disagree with the idea, not the person, and they have a say that changes something in the lesson."
+     },
+     "fix": {
+      "en": "Give students two sentence starters for the next group task: \"I'd like to add...\" and \"I see it differently because...\". Teach one calm-down step (pause, re-read, ask a peer) and name it when you see a student use it. Let the class choose one thing (task route, partner or order) and act on their choice."
+     },
+     "why": {
+      "en": "Students in SEL programs taught by their own teachers improved in social skills, behavior and achievement, gaining 11 percentile points on average.",
+      "cite": [
+       "durlak2011"
+      ]
+     }
+    },
+    {
+     "id": "g5",
+     "weight": 2,
+     "short": {
+      "en": "Digital citizenship"
+     },
+     "text": {
+      "en": "Students keep the class technology norms: devices only where they help the task, sources credited, AI help declared, copyright respected. With no devices, the teacher raises these norms where the task calls for them."
+     },
+     "fix": {
+      "en": "Before the next device lesson, write on the board what the device lets students do better or faster; if you can't, drop it. Add one line to every product: \"Sources and AI help:\". When a student uses an image or text, ask \"Who made this, and may we use it?\""
+     },
+     "why": {
+      "en": "Digital citizenship is the set of norms for appropriate, responsible technology use, and like other class norms it has to be taught.",
+      "cite": [
+       "ribble2015"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "bands": [
+  {
+   "min": 0,
+   "name": {
+    "en": "Task squeezed out"
+   },
+   "desc": {
+    "en": "Most of the lesson is input; students reach the productive task late, if at all."
+   }
+  },
+  {
+   "min": 40,
+   "name": {
+    "en": "Moving toward flow"
+   },
+   "desc": {
+    "en": "The four stages are there, but up-front teaching still crowds out time on the product."
+   }
+  },
+  {
+   "min": 65,
+   "name": {
+    "en": "Flowing, with gaps"
+   },
+   "desc": {
+    "en": "Students spend most of the lesson on the product, with a few links still missing."
+   }
+  },
+  {
+   "min": 85,
+   "name": {
+    "en": "In full flow"
+   },
+   "desc": {
+    "en": "Students open with the task and stay on it, get support or challenge only when the evidence calls for it, and finish a product that shows the learning."
+   }
+  }
+ ],
+ "bandCap": {
+  "sectionBelow": 40,
+  "maxBand": 2
+ },
+ "priorities": {
+  "count": 3,
+  "freeMinWeight": 2
+ },
+ "nextLevel": {
+  "en": "All twenty-three look-fors are in place. Next challenge: invite a colleague to watch one lesson with a stopwatch and record how many minutes students spend on the product, who went to support or challenge and how quickly they returned. Compare it with your plan and change the one thing that cost the most task time."
+ },
+ "related": {
+  "title": {
+   "en": "Related work"
+  },
+  "paragraphs": [
+   {
+    "en": "QuadFlow is my framework for planning and running a lesson. It comes from my book Teachers' Guidebook to Task Switching Dynamics (Amri, 2024) and is a companion to QuadLens: plan and run with QuadFlow, observe with QuadLens. It draws on established research: problem solving followed by instruction built on students' attempts (Loibl et al., 2017; Sinha & Kapur, 2021), support given to the students who need it and then faded (van de Pol et al., 2010), the risk of re-teaching what students already know (Kalyuga et al., 2003), differentiation built into the teaching (Deunk et al., 2018), and feedback students act on (Wisniewski et al., 2020)."
+   },
+   {
+    "en": "What QuadFlow adds is the Transitional model on one ground: students meet the task first, a stuck point is the signal for support, support sends them straight back to the product where they use what they learned, and the product becomes the evidence of learning. Underneath sits the same social learning environment as QuadLens."
+   }
+  ],
+  "limitation": {
+   "en": "The research on when to teach pulls two ways. Kirschner et al. (2006) argue that novices need full guidance first; Loibl et al. (2017) and Sinha and Kapur (2021) find that starting with the problem helps when the teaching that follows builds on students' attempts. QuadFlow follows the second view, with short explicit teaching only at the stuck point. Task-switching research (Monsell, 2003) shows that moving between unrelated tasks costs time and accuracy; Task Switching Dynamics is purposeful return to one task, which this research does not test directly. Eliciting word meanings helps students remember those words (Bertsch et al., 2007), but context-clue strategies have not been shown to improve general reading comprehension (Wright & Cervetti, 2017). Deunk et al. (2018) and Korpershoek et al. (2016) studied primary schools; the belonging studies are correlational; Rosenshine (2012) is a practitioner synthesis, not a meta-analysis."
+  }
+ },
+ "references": [
+  {
+   "id": "abrami2015",
+   "short": "Abrami et al., 2015",
+   "apa": {
+    "en": "Abrami, P. C., Bernard, R. M., Borokhovski, E., Waddington, D. I., Wade, C. A., & Persson, T. (2015). Strategies for teaching students to think critically: A meta-analysis. *Review of Educational Research, 85*(2), 275–314. https://doi.org/10.3102/0034654314551063"
+   }
+  },
+  {
+   "id": "amri2024",
+   "short": "Amri, 2024",
+   "apa": {
+    "en": "Amri, A. S. M. (2024). *Teachers' guidebook to task switching dynamics*. Manahej Educational Books Company."
+   }
+  },
+  {
+   "id": "andrade2010",
+   "short": "Andrade et al., 2010",
+   "apa": {
+    "en": "Andrade, H. L., Du, Y., & Mycek, K. (2010). Rubric-referenced self-assessment and middle school students' writing. *Assessment in Education: Principles, Policy & Practice, 17*(2), 199–214. https://doi.org/10.1080/09695941003696172"
+   }
+  },
+  {
+   "id": "banas2011",
+   "short": "Banas et al., 2011",
+   "apa": {
+    "en": "Banas, J. A., Dunbar, N., Rodriguez, D., & Liu, S.-J. (2011). A review of humor in educational settings: Four decades of research. *Communication Education, 60*(1), 115–144. https://doi.org/10.1080/03634523.2010.496867"
+   }
+  },
+  {
+   "id": "bertsch2007",
+   "short": "Bertsch et al., 2007",
+   "apa": {
+    "en": "Bertsch, S., Pesta, B. J., Wiscott, R., & McDaniel, M. A. (2007). The generation effect: A meta-analytic review. *Memory & Cognition, 35*(2), 201–210. https://doi.org/10.3758/BF03193441"
+   }
+  },
+  {
+   "id": "black1998",
+   "short": "Black & Wiliam, 1998",
+   "apa": {
+    "en": "Black, P., & Wiliam, D. (1998). Assessment and classroom learning. *Assessment in Education: Principles, Policy & Practice, 5*(1), 7–74. https://doi.org/10.1080/0969595980050102"
+   }
+  },
+  {
+   "id": "chi2014",
+   "short": "Chi & Wylie, 2014",
+   "apa": {
+    "en": "Chi, M. T. H., & Wylie, R. (2014). The ICAP framework: Linking cognitive engagement to active learning outcomes. *Educational Psychologist, 49*(4), 219–243. https://doi.org/10.1080/00461520.2014.965823"
+   }
+  },
+  {
+   "id": "deunk2018",
+   "short": "Deunk et al., 2018",
+   "apa": {
+    "en": "Deunk, M. I., Smale-Jacobse, A. E., de Boer, H., Doolaard, S., & Bosker, R. J. (2018). Effective differentiation practices: A systematic review and meta-analysis of studies on the cognitive effects of differentiation practices in primary education. *Educational Research Review, 24*, 31–54. https://doi.org/10.1016/j.edurev.2018.02.002"
+   }
+  },
+  {
+   "id": "double2020",
+   "short": "Double et al., 2020",
+   "apa": {
+    "en": "Double, K. S., McGrane, J. A., & Hopfenbeck, T. N. (2020). The impact of peer assessment on academic performance: A meta-analysis of control group studies. *Educational Psychology Review, 32*(2), 481–509. https://doi.org/10.1007/s10648-019-09510-3"
+   }
+  },
+  {
+   "id": "durlak2011",
+   "short": "Durlak et al., 2011",
+   "apa": {
+    "en": "Durlak, J. A., Weissberg, R. P., Dymnicki, A. B., Taylor, R. D., & Schellinger, K. B. (2011). The impact of enhancing students' social and emotional learning: A meta-analysis of school-based universal interventions. *Child Development, 82*(1), 405–432. https://doi.org/10.1111/j.1467-8624.2010.01564.x"
+   }
+  },
+  {
+   "id": "fiorella2016",
+   "short": "Fiorella & Mayer, 2016",
+   "apa": {
+    "en": "Fiorella, L., & Mayer, R. E. (2016). Eight ways to promote generative learning. *Educational Psychology Review, 28*(4), 717–741. https://doi.org/10.1007/s10648-015-9348-9"
+   }
+  },
+  {
+   "id": "goodenow1993",
+   "short": "Goodenow & Grady, 1993",
+   "apa": {
+    "en": "Goodenow, C., & Grady, K. E. (1993). The relationship of school belonging and friends' values to academic motivation among urban adolescent students. *Journal of Experimental Education, 62*(1), 60–71. https://doi.org/10.1080/00220973.1993.9943831"
+   }
+  },
+  {
+   "id": "hattie2007",
+   "short": "Hattie & Timperley, 2007",
+   "apa": {
+    "en": "Hattie, J., & Timperley, H. (2007). The power of feedback. *Review of Educational Research, 77*(1), 81–112. https://doi.org/10.3102/003465430298487"
+   }
+  },
+  {
+   "id": "kalyuga2003",
+   "short": "Kalyuga et al., 2003",
+   "apa": {
+    "en": "Kalyuga, S., Ayres, P., Chandler, P., & Sweller, J. (2003). The expertise reversal effect. *Educational Psychologist, 38*(1), 23–31. https://doi.org/10.1207/S15326985EP3801_4"
+   }
+  },
+  {
+   "id": "kirschner2006",
+   "short": "Kirschner et al., 2006",
+   "apa": {
+    "en": "Kirschner, P. A., Sweller, J., & Clark, R. E. (2006). Why minimal guidance during instruction does not work: An analysis of the failure of constructivist, discovery, problem-based, experiential, and inquiry-based teaching. *Educational Psychologist, 41*(2), 75–86. https://doi.org/10.1207/s15326985ep4102_1"
+   }
+  },
+  {
+   "id": "korpershoek2016",
+   "short": "Korpershoek et al., 2016",
+   "apa": {
+    "en": "Korpershoek, H., Harms, T., de Boer, H., van Kuijk, M., & Doolaard, S. (2016). A meta-analysis of the effects of classroom management strategies and classroom management programs on students' academic, behavioral, emotional, and motivational outcomes. *Review of Educational Research, 86*(3), 643–680. https://doi.org/10.3102/0034654315626799"
+   }
+  },
+  {
+   "id": "korpershoek2020",
+   "short": "Korpershoek et al., 2020",
+   "apa": {
+    "en": "Korpershoek, H., Canrinus, E. T., Fokkens-Bruinsma, M., & de Boer, H. (2020). The relationships between school belonging and students' motivational, social-emotional, behavioural, and academic outcomes in secondary education: A meta-analytic review. *Research Papers in Education, 35*(6), 641–680. https://doi.org/10.1080/02671522.2019.1615116"
+   }
+  },
+  {
+   "id": "loibl2017",
+   "short": "Loibl et al., 2017",
+   "apa": {
+    "en": "Loibl, K., Roll, I., & Rummel, N. (2017). Towards a theory of when and how problem solving followed by instruction supports learning. *Educational Psychology Review, 29*(4), 693–715. https://doi.org/10.1007/s10648-016-9379-x"
+   }
+  },
+  {
+   "id": "mayer2002",
+   "short": "Mayer, 2002",
+   "apa": {
+    "en": "Mayer, R. E. (2002). Rote versus meaningful learning. *Theory Into Practice, 41*(4), 226–232. https://doi.org/10.1207/s15430421tip4104_4"
+   }
+  },
+  {
+   "id": "monsell2003",
+   "short": "Monsell, 2003",
+   "apa": {
+    "en": "Monsell, S. (2003). Task switching. *Trends in Cognitive Sciences, 7*(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+   }
+  },
+  {
+   "id": "panadero2017",
+   "short": "Panadero et al., 2017",
+   "apa": {
+    "en": "Panadero, E., Jonsson, A., & Botella, J. (2017). Effects of self-assessment on self-regulated learning and self-efficacy: Four meta-analyses. *Educational Research Review, 22*, 74–98. https://doi.org/10.1016/j.edurev.2017.08.004"
+   }
+  },
+  {
+   "id": "purcellgates2007",
+   "short": "Purcell-Gates et al., 2007",
+   "apa": {
+    "en": "Purcell-Gates, V., Duke, N. K., & Martineau, J. A. (2007). Learning to read and write genre-specific text: Roles of authentic experience and explicit teaching. *Reading Research Quarterly, 42*(1), 8–45. https://doi.org/10.1598/RRQ.42.1.1"
+   }
+  },
+  {
+   "id": "ribble2015",
+   "short": "Ribble, 2015",
+   "apa": {
+    "en": "Ribble, M. (2015). *Digital citizenship in schools: Nine elements all students should know* (3rd ed.). International Society for Technology in Education."
+   }
+  },
+  {
+   "id": "roscoe2007",
+   "short": "Roscoe & Chi, 2007",
+   "apa": {
+    "en": "Roscoe, R. D., & Chi, M. T. H. (2007). Understanding tutor learning: Knowledge-building and knowledge-telling in peer tutors' explanations and questions. *Review of Educational Research, 77*(4), 534–574. https://doi.org/10.3102/0034654307309920"
+   }
+  },
+  {
+   "id": "rosenshine2012",
+   "short": "Rosenshine, 2012",
+   "apa": {
+    "en": "Rosenshine, B. (2012). Principles of instruction: Research-based strategies that all teachers should know. *American Educator, 36*(1), 12–19, 39. https://www.aft.org/sites/default/files/periodicals/Rosenshine.pdf"
+   }
+  },
+  {
+   "id": "sadler1989",
+   "short": "Sadler, 1989",
+   "apa": {
+    "en": "Sadler, D. R. (1989). Formative assessment and the design of instructional systems. *Instructional Science, 18*(2), 119–144. https://doi.org/10.1007/BF00117714"
+   }
+  },
+  {
+   "id": "schwartz1998",
+   "short": "Schwartz & Bransford, 1998",
+   "apa": {
+    "en": "Schwartz, D. L., & Bransford, J. D. (1998). A time for telling. *Cognition and Instruction, 16*(4), 475–522. https://doi.org/10.1207/s1532690xci1604_4"
+   }
+  },
+  {
+   "id": "sinha2021",
+   "short": "Sinha & Kapur, 2021",
+   "apa": {
+    "en": "Sinha, T., & Kapur, M. (2021). When problem solving followed by instruction works: Evidence for productive failure. *Review of Educational Research, 91*(5), 761–798. https://doi.org/10.3102/00346543211019105"
+   }
+  },
+  {
+   "id": "steuer2013",
+   "short": "Steuer et al., 2013",
+   "apa": {
+    "en": "Steuer, G., Rosentritt-Brunn, G., & Dresel, M. (2013). Dealing with errors in mathematics classrooms: Structure and relevance of perceived error climate. *Contemporary Educational Psychology, 38*(3), 196–210. https://opus.bibliothek.uni-augsburg.de/opus4/40734"
+   }
+  },
+  {
+   "id": "vandepol2010",
+   "short": "van de Pol et al., 2010",
+   "apa": {
+    "en": "van de Pol, J., Volman, M., & Beishuizen, J. (2010). Scaffolding in teacher–student interaction: A decade of research. *Educational Psychology Review, 22*(3), 271–296. https://doi.org/10.1007/s10648-010-9127-6"
+   }
+  },
+  {
+   "id": "wisniewski2020",
+   "short": "Wisniewski et al., 2020",
+   "apa": {
+    "en": "Wisniewski, B., Zierer, K., & Hattie, J. (2020). The power of feedback revisited: A meta-analysis of educational feedback research. *Frontiers in Psychology, 10*, Article 3087. https://doi.org/10.3389/fpsyg.2019.03087"
+   }
+  },
+  {
+   "id": "wright2017",
+   "short": "Wright & Cervetti, 2017",
+   "apa": {
+    "en": "Wright, T. S., & Cervetti, G. N. (2017). A systematic review of the research on vocabulary instruction that impacts text comprehension. *Reading Research Quarterly, 52*(2), 203–226. https://doi.org/10.1002/rrq.163"
+   }
+  }
+ ],
+ "about": {
+  "title": {
+   "en": "About Dr. A. Sattar Amri"
+  },
+  "alt": {
+   "en": "Dr. A. Sattar Amri"
+  },
+  "bio": {
+   "en": "Dr. A. Sattar Amri is the General Director of Al Rawabi Schools, Bahrain. He has worked in education for more than 30 years, as a teacher, head of department, school improvement partner and principal. He is a Professional Certified Trainer (PCT) with Canada Global Center and an Edexcel Certified Quality Consultant.\n\nHe created QuadLens, QuadFlow, KUD Lesson Design, LeadCTRM and QuadOwn. QuadFlow comes from his book Task Switching Dynamics. He also hosts Teacher's Lighthouse on YouTube."
+  }
+ },
+ "contact": {
+  "title": {
+   "en": "Bring QuadFlow to your school"
+  },
+  "body": {
+   "en": "Workshops on running lessons in the Transitional model, lesson visits with heads of department, and coaching so students in every class spend most of the lesson on the productive task."
+  },
+  "whatsapp": "97339414182",
+  "phoneDisplay": "+973 3941 4182",
+  "email": "sattar@sattaramri.com,a.sattar73@gmail.com"
+ },
+ "pdf": {
+  "title": {
+   "en": "The QuadFlow lesson checklist"
+  },
+  "subtitle": {
+   "en": "Use it to plan a lesson, observe one, or reflect on your own teaching. A companion to QuadLens."
+  },
+  "lessonLine": {
+   "en": "Lesson / class / date:"
+  },
+  "tickHint": {
+   "en": "Tick what the plan or lesson shows. Leave a box blank if it isn't there yet."
+  },
+  "reflectTitle": {
+   "en": "Quick reflection"
+  },
+  "reflectQs": [
+   {
+    "en": "Where did students stay on the productive task, and where did the flow break?"
+   },
+   {
+    "en": "Is the ground conducive? If not, which practice comes first?"
+   },
+   {
+    "en": "Which stage will I strengthen next lesson, and how?"
+   }
+  ],
+  "onlineLine": {
+   "en": "Get your top priority online: asattar73-mnm.github.io/quadflow"
+  },
+  "credit": {
+   "en": "QuadFlow by Dr. A. Sattar Amri · from Task Switching Dynamics · Teacher's Lighthouse · YouTube @TeachersLighthouseTV · sattar@sattaramri.com · a.sattar73@gmail.com · WhatsApp +973 3941 4182"
+  },
+  "rights": {
+   "en": "© Dr. A. Sattar Amri | All Rights Reserved. Free to use in your own school; not for resale."
+  },
+  "groundNoteTitle": {
+   "en": "The four stages stand on a ground"
+  },
+  "groundNote": {
+   "en": "Under the four stages sits the social learning environment (G), the same five practices as in QuadLens. Tick it beside the stages, never inside the score. The ground is conducive when all five are ticked. If it isn't, fix the ground first."
+  },
+  "compact": true
+ },
+ "labels": {
+  "emailBtn": {
+   "en": "Email me"
+  },
+  "contactLine": {
+   "en": "WhatsApp {phone} · sattar@sattaramri.com · a.sattar73@gmail.com"
+  }
+ },
+ "extensions": {
+  "layers": [
+   {
+    "id": "flow",
+    "tag": "flow",
+    "name": {
+     "en": "Transitional flow: task first, support at the stuck point"
+    },
+    "capBelow": 40,
+    "capName": {
+     "en": "Transitional flow"
+    },
+    "readings": {
+     "none": {
+      "en": "The lesson runs on the Linear model: teach first, task later. Open with the task and move the teaching to the stuck points."
+     },
+     "low": {
+      "en": "Mostly Linear. Students wait through input before the product. Cut the up-front teaching and send students to support only when they get stuck."
+     },
+     "mid": {
+      "en": "Moving to the Transitional model. Close the remaining link so students return to the product after support and finish it in the lesson."
+     },
+     "full": {
+      "en": "A Transitional lesson: students open with the task, move with purpose, go to support only when stuck, come straight back and finish the product."
+     }
+    }
+   }
+  ]
+ }
+}

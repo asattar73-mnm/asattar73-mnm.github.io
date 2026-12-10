@@ -1,0 +1,71 @@
+/* Creations Toolkit checklist.css v1.1.0: printable A4 checklist, shared by every tool */
+@page { size: A4; margin: 12mm 13mm 12mm; }
+:root { --navy: #0E1B3D; --gold: #F2C14E; --gold-deep: #B8861B; --gold-text: #8A6410; --ivory: #FBF8F1; --ink: #18213A; --muted: #5A6278; --line: #E4DED0;
+  --display: "Merriweather", Georgia, serif; --body: "Lato", "Segoe UI", Arial, sans-serif; }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html, body { margin: 0; }
+body { font-family: var(--body); color: var(--ink); font-size: 11.5pt; line-height: 1.4; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.15; }
+.top { background: var(--navy); color: var(--ivory); border-radius: 8px; padding: 16px 20px 18px; }
+.top .brand { font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+.top h1 { font-size: 26pt; margin-top: 4px; }
+.top h1 em { font-style: normal; color: var(--gold); }
+.top p { margin: 5px 0 0; color: #DDE1EA; font-size: 10.5pt; }
+.meta { display: flex; justify-content: space-between; gap: 12px; margin: 8px 0 4px; font-size: 9pt; color: var(--muted); }
+.meta .line { flex: 1; border-bottom: 1px solid #999; margin-inline-start: 6px; }
+.meta .lessonline { display: flex; flex: 1.2; }
+.sec { border: 1px solid var(--line); border-radius: 8px; margin-top: 12px; padding: 10px 14px 7px; break-inside: avoid; }
+.sec-h { display: flex; align-items: baseline; gap: 10px; border-bottom: 1.5px solid var(--gold-deep); padding-bottom: 4px; }
+.sec-h .n { font-family: var(--display); font-size: 19pt; color: var(--gold-deep); line-height: 1; }
+.sec-h h2 { font-size: 15.5pt; color: var(--navy); }
+.sec-h .q { margin-inline-start: auto; font-size: 8.8pt; color: var(--muted); font-style: italic; text-align: end; }
+.row { display: grid; grid-template-columns: 16px 1fr; gap: 10px; padding: 7.5px 0; border-top: 1px solid #F0EBDF; }
+.row:first-of-type { border-top: 0; }
+.box { width: 14px; height: 14px; border: 1.5px solid var(--navy); border-radius: 2px; margin-top: 1px; }
+.code { font-weight: 700; font-size: 7.5pt; background: var(--navy); color: var(--gold); border-radius: 3px; padding: 0 4px; margin-inline-end: 3px; }
+.count { text-align: end; font-size: 8.5pt; color: var(--muted); margin-top: 1px; }
+.reflect { margin-top: 12px; border: 1.5px dashed var(--gold-deep); border-radius: 8px; padding: 7px 12px; break-inside: avoid; }
+.reflect h3 { font-size: 12pt; color: var(--navy); }
+.reflect .rq { margin-top: 5px; font-size: 9.5pt; }
+.reflect .rl { border-bottom: 1px solid #999; height: 24px; }
+.foot { margin-top: 8px; font-size: 8pt; color: var(--muted); border-top: 1px solid var(--line); padding-top: 5px; }
+.foot b { color: var(--gold-text); }
+.pagebreak { break-before: page; }
+
+.uses { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin-top: 10px; }
+.uses div { background: var(--ivory); border-radius: 8px; padding: 8px 10px; font-size: 9.5pt; color: var(--muted); }
+.uses b { display: block; font-family: var(--display); font-weight: 400; font-size: 12.5pt; color: var(--navy); }
+.reflect .rq { margin-top: 8px; }
+.foot { margin-top: 12px; }
+.scorehint { margin-top: 6px; font-size: 9pt; color: var(--muted); }
+
+/* 1.1.0: ground strip */
+.sec.ground { border: 1.5px solid var(--gold-deep); border-top: 5px solid var(--gold); background: #FFFDF7; }
+.sec.ground .sec-h .n { color: var(--gold-text); }
+.has-ground { line-height: 1.32; }
+.has-ground .row { padding: 3px 0; }
+.has-ground .sec { margin-top: 9px; padding-top: 8px; }
+.has-ground .reflect .rl { height: 18px; }
+.has-ground .reflect .rq { margin-top: 5px; }
+.sec.ground .sec-h h2 { white-space: nowrap; }
+.has-ground .rqs { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 14px; }
+.has-ground .rqc .rl + .rl { display: none; }
+.has-ground .foot { margin-top: 6px; }
+.has-ground .sec { margin-top: 7px; padding-bottom: 4px; }
+.has-ground .reflect { margin-top: 8px; padding: 5px 12px 7px; }
+.has-ground .meta { margin: 6px 0 2px; }
+.gnote { margin-top: 12px; border-inline-start: 4px solid var(--gold); background: var(--ivory); padding: 10px 14px; font-size: 10pt; color: var(--ink); break-inside: avoid; }
+.gnote b { display: block; font-family: var(--display); font-weight: 400; font-size: 13pt; color: var(--navy); margin-bottom: 2px; }
+
+/* 1.5.0: framework mark */
+.top { position: relative; }
+.top .tlogo { position: absolute; inset-inline-end: 14px; top: 12px; width: 52px; height: 52px; border-radius: 10px; }
+h1, h2, h3 { font-weight: 700; }
+
+/* 1.5.0: optional compact print for long checklists (pdf.compact) */
+.compact { font-size: 10.4pt; line-height: 1.28; }
+.compact .row { padding: 2px 0; }
+.compact .sec-h h2 { font-size: 14pt; }
+.compact .top h1 { font-size: 23pt; }
+.compact .uses div { padding: 6px 9px; font-size: 9pt; }
+.compact .gnote { margin-top: 8px; padding: 7px 12px; font-size: 9.5pt; }

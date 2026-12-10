@@ -1,0 +1,1171 @@
+{
+  "meta": {
+    "id": "leadctrm",
+    "name": {
+      "en": "LeadCTRM"
+    },
+    "lang": "en",
+    "dir": "ltr",
+    "dataVersion": "1.1.0",
+    "pageTitle": {
+      "en": "LeadCTRM | Dr. A. Sattar Amri"
+    },
+    "ogTitle": {
+      "en": "LeadCTRM: when change doesn't happen, check the CTRM"
+    },
+    "pageDescription": {
+      "en": "LeadCTRM is a change-management checklist for school leaders: twenty-six look-fors across Clarity, Training, Resources and Mindset and motivation. Use it before you launch a change, and when a change stalls to find the missing condition."
+    }
+  },
+  "links": {
+    "youtube": "https://www.youtube.com/@TeachersLighthouseTV",
+    "card": "https://asattar73-mnm.github.io/links/"
+  },
+  "hero": {
+    "brandline": {
+      "en": "LeadCTRM"
+    },
+    "byline": {
+      "en": "· by Dr. A. Sattar Amri"
+    },
+    "headline": {
+      "en": "When change doesn't happen, check the {CTRM}."
+    },
+    "lead": {
+      "en": "LeadCTRM is a change-management framework for school leaders. Use it before launch to put the four conditions in place, and when a change stalls to find which one is missing: Clarity, Training, Resources or Mindset."
+    },
+    "lettersLabel": {
+      "en": "The four stages"
+    },
+    "pdf": "leadctrm-checklist.pdf"
+  },
+  "overview": [
+    {
+      "type": "cards",
+      "title": {
+        "en": "The four stages"
+      },
+      "intro": {
+        "en": "Each stage asks one question about the team. A change takes hold when the answer to all four is yes."
+      }
+    },
+    {
+      "type": "note",
+      "title": {
+        "en": "Three dimensions of change"
+      },
+      "blockTitle": {
+        "en": "Knowledge, skill, attitude, and the means to use them"
+      },
+      "body": {
+        "en": "Change needs knowledge (Clarity: what we aim for and why now), skill (Training: can we do it) and attitude (Mindset: do we believe we can, and keep going). Resources make all three possible. When a change stalls, one of the four is missing."
+      }
+    },
+    {
+      "type": "flow",
+      "title": {
+        "en": "Two orders, one framework"
+      },
+      "intro": {
+        "en": "Use one order to launch a change and another to diagnose one that is stalling."
+      },
+      "blockTitle": {
+        "en": "Launching a change"
+      },
+      "ariaLabel": {
+        "en": "Clarity, then Training, then Resources, then Mindset and motivation"
+      },
+      "steps": [
+        "C",
+        "T",
+        "R",
+        "M"
+      ],
+      "body": {
+        "en": "Win commitment and make the goal clear, build the capacity, put the support in place, then grow the mindset that carries people through the dip."
+      }
+    },
+    {
+      "type": "note",
+      "title": {
+        "en": "Diagnosing a change that is stalling"
+      },
+      "blockTitle": {
+        "en": "Check C, then R, then T, then M"
+      },
+      "body": {
+        "en": "Clarity is the most common gap and the cheapest to fix. Check Resources before Training. Look at mindset last, so people aren't blamed for problems the system created. Your results follow the same logic: foundation gaps in Clarity, Training and Resources come up before mindset."
+      }
+    },
+    {
+      "type": "table",
+      "title": {
+        "en": "M is also a layer across C, T and R"
+      },
+      "intro": {
+        "en": "Mindset is stage 4, and it also runs through the first three stages. Your results show both."
+      },
+      "blockTitle": {
+        "en": "Mindset inside each stage"
+      },
+      "rows": [
+        {
+          "label": {
+            "en": "In Clarity"
+          },
+          "text": {
+            "en": "The goal is framed as a challenge worth taking on, and the team helps set it."
+          }
+        },
+        {
+          "label": {
+            "en": "In Training"
+          },
+          "text": {
+            "en": "Mistakes during practice are expected and discussed; coaching is about growth, not judgment."
+          }
+        },
+        {
+          "label": {
+            "en": "In Resources"
+          },
+          "text": {
+            "en": "Support is offered as investment in people, not as supervision."
+          }
+        }
+      ]
+    }
+  ],
+  "checklist": {
+    "title": {
+      "en": "The LeadCTRM checklist"
+    },
+    "intro": {
+      "en": "Twenty-six look-fors across the four stages. Tick what is true for one change, then press Show my results. Use it to plan a change, diagnose one that is stalling, or reflect afterwards."
+    },
+    "pdfLink": {
+      "en": "Prefer paper? Download the printable checklist."
+    },
+    "panelTitle": {
+      "en": "Your change so far"
+    }
+  },
+  "sections": [
+    {
+      "id": "CL",
+      "letter": "C",
+      "name": {
+        "en": "Clarity"
+      },
+      "question": {
+        "en": "Does everyone know the goal, see why it matters now, and commit to it?"
+      },
+      "overview": {
+        "kicker": {
+          "en": "Stage 1 · the what"
+        },
+        "points": [
+          {
+            "en": "BI · Commitment: concerns answered before launch; urgency seen in the data"
+          },
+          {
+            "en": "IG · Impact goal: a change for students, seen in their work"
+          },
+          {
+            "en": "KPI · Baseline, target, date and data source; OW · one owner each"
+          },
+          {
+            "en": "AP · Action plan: steps, owners, dates, milestones"
+          }
+        ]
+      },
+      "readings": {
+        "none": {
+          "en": "Nobody can yet say what the team is aiming for or how it will be measured. Rewrite the goal as a change for students first."
+        },
+        "low": {
+          "en": "There is a goal, but commitment, KPIs, owners or a plan are missing. Answer the team's concerns and fill the KPI table before anything else."
+        },
+        "mid": {
+          "en": "The goal is mostly clear. Close the last gaps so every owner can explain it in their own words."
+        },
+        "full": {
+          "en": "The goal is clear, measured and owned. Staff can explain it and their part in it."
+        }
+      },
+      "criteria": [
+        {
+          "id": "c0",
+          "weight": 3,
+          "code": "BI",
+          "text": {
+            "en": "Before launch, every concern was heard and answered, and staff committed to trying the change."
+          },
+          "fix": {
+            "en": "Hold one launch meeting for questions and concerns only. Answer each one, or change the plan, before you start. Close by asking each member to commit to trying the change for a set period, then review it together."
+          },
+          "why": {
+            "en": "Ownership is more an outcome of a good change process than a precondition for it: people commit to trying first, and belief follows the results they see.",
+            "cite": [
+              "fullan2008",
+              "guskey2002"
+            ]
+          },
+          "tags": [
+            "ready"
+          ]
+        },
+        {
+          "id": "c1",
+          "weight": 3,
+          "code": "IG",
+          "text": {
+            "en": "The goal names a change for students that can be seen in their work or results, not an activity for staff."
+          },
+          "fix": {
+            "en": "Rewrite the goal so it starts with \"Students will...\" and names something you can see in their work or results. If it still reads as \"teachers will attend\" or \"we will introduce\", that is an activity; move it into the plan and keep looking for the student change."
+          },
+          "why": {
+            "en": "Leaders who set and communicate clear learning goals for students had a moderate effect on student outcomes across the studies reviewed.",
+            "cite": [
+              "robinson2008"
+            ]
+          },
+          "tags": [
+            "ready"
+          ]
+        },
+        {
+          "id": "c2",
+          "weight": 3,
+          "code": "KPI",
+          "text": {
+            "en": "Each KPI has a baseline, a target, a date and a data source, so progress can be verified, not assumed."
+          },
+          "fix": {
+            "en": "Put the KPIs in a four-column table (baseline, target, date, data source) and fill it at your next team meeting. A KPI with a blank cell stays off the plan until the cell is filled."
+          },
+          "why": {
+            "en": "Specific, hard goals lead to better performance than \"do your best\", which gives people no clear standard to aim at.",
+            "cite": [
+              "locke2002"
+            ]
+          },
+          "tags": [
+            "ready"
+          ]
+        },
+        {
+          "id": "c4",
+          "weight": 2,
+          "code": "BI",
+          "text": {
+            "en": "The team examined the baseline data, saw the urgency and helped shape the goal before it was fixed."
+          },
+          "fix": {
+            "en": "Before you fix the goal, give the team the baseline data in a 30-minute meeting and ask them to propose the target and the first KPI. Change your draft wherever their case is better than yours."
+          },
+          "why": {
+            "en": "In higher-performing schools, staff agreed on the school's goals more than in similar lower-performing schools.",
+            "cite": [
+              "robinson2008"
+            ]
+          },
+          "tags": [
+            "m"
+          ]
+        },
+        {
+          "id": "c5",
+          "weight": 2,
+          "code": "OW",
+          "text": {
+            "en": "Every KPI has one named owner who leads it and reports its progress."
+          },
+          "fix": {
+            "en": "Write one person's name next to each KPI, not a department or \"all staff\". Tell each owner this week and agree the date of their first check-in with you."
+          },
+          "why": {
+            "en": "People put in less effort on a group task when their own contribution can't be seen or evaluated; making it individual and identifiable reduces that drop.",
+            "cite": [
+              "karau1993"
+            ]
+          }
+        },
+        {
+          "id": "c6",
+          "weight": 2,
+          "code": "OW",
+          "text": {
+            "en": "Staff can explain the goal, why it matters now, what students will gain and their own part in it, in their own words."
+          },
+          "fix": {
+            "en": "This week, ask three staff in passing: \"What are we aiming for, why now, what will students gain, and what's your part?\" If two of the three can't answer, go back to the launch meeting before anything else."
+          },
+          "why": {
+            "en": "Goal setting works when staff understand the goal and become committed to it, which goes beyond writing it into a plan.",
+            "cite": [
+              "robinson2008"
+            ]
+          }
+        },
+        {
+          "id": "c7",
+          "weight": 1,
+          "code": "M",
+          "text": {
+            "en": "The goal is framed as a challenge worth taking on."
+          },
+          "fix": {
+            "en": "When you present the goal, say why it is hard and what students gain if the team reaches it. Then ask the team what result would make them proud to report at the end of the year."
+          },
+          "why": {
+            "en": "Commitment to a hard goal rises when people see it as important, and leaders can build that with a vision worth working toward.",
+            "cite": [
+              "locke2002"
+            ]
+          },
+          "tags": [
+            "m"
+          ]
+        },
+        {
+          "id": "c8",
+          "weight": 2,
+          "code": "AP",
+          "text": {
+            "en": "The change has a short action plan: steps, owners, dates and milestones, with at least one leading KPI checked before the final result."
+          },
+          "fix": {
+            "en": "Write the plan on one page: four to six steps, each with an owner and a date, and a milestone every four to six weeks. Make the first milestone a leading KPI you can check early, such as the share of visited lessons using the practice."
+          },
+          "why": {
+            "en": "Without an action plan, a change tends to get false starts; goals work only when people get feedback on their progress in time to adjust.",
+            "cite": [
+              "knoster2000",
+              "locke2002"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR",
+      "letter": "T",
+      "name": {
+        "en": "Training"
+      },
+      "question": {
+        "en": "Can everyone do what the change needs?"
+      },
+      "overview": {
+        "kicker": {
+          "en": "Stage 2 · capacity"
+        },
+        "points": [
+          {
+            "en": "GA · Gap analysis: train only for the gap the evidence shows"
+          },
+          {
+            "en": "MC · Model, practice with feedback, coach in classrooms"
+          },
+          {
+            "en": "RD · Readiness: everyone shows the practice before it is expected"
+          },
+          {
+            "en": "EM · Hand over decisions as capacity grows"
+          }
+        ]
+      },
+      "readings": {
+        "none": {
+          "en": "Training isn't based on evidence of a gap yet. Visit five lessons before you plan any session."
+        },
+        "low": {
+          "en": "Some training happens, but it isn't aimed at the real gap or followed into classrooms. Put coaching visits in the calendar."
+        },
+        "mid": {
+          "en": "Training mostly builds the practice. Close the gaps so staff use it without being prompted."
+        },
+        "full": {
+          "en": "Staff are trained for the real gap, coached in class and trusted with decisions."
+        }
+      },
+      "criteria": [
+        {
+          "id": "t1",
+          "weight": 3,
+          "code": "GA",
+          "text": {
+            "en": "Training targets the gap that evidence showed (lesson visits, student work, staff self-rating), not what staff already do well."
+          },
+          "fix": {
+            "en": "Before you book any training, collect two kinds of evidence on the practice, such as short visits to five lessons and a staff self-rating (a training needs analysis). Write the gap in one sentence, plan only for that, and cut any part of the session that covers what staff already do well."
+          },
+          "why": {
+            "en": "Professional learning that improved student outcomes started by asking what students needed to learn, then what teachers needed to learn to meet those needs.",
+            "cite": [
+              "timperley2007"
+            ]
+          },
+          "tags": [
+            "ready"
+          ]
+        },
+        {
+          "id": "t3",
+          "weight": 2,
+          "code": "MC",
+          "text": {
+            "en": "The practice was modeled, practiced with feedback, then tried in class with students."
+          },
+          "fix": {
+            "en": "Build the session in three parts: a short model (live or on video), staff practicing with a colleague, and feedback against two or three look-fors. End with the date each teacher will try it in class."
+          },
+          "why": {
+            "en": "Training that combines modeling, rehearsal and feedback with goal-setting and follow-up in school tended to have larger effects, though the difference is not yet certain.",
+            "cite": [
+              "sims2021"
+            ]
+          }
+        },
+        {
+          "id": "t4",
+          "weight": 2,
+          "code": "MC",
+          "text": {
+            "en": "Follow-up coaching in classrooms is scheduled, not left open."
+          },
+          "fix": {
+            "en": "Before the training day ends, put a coaching visit within two weeks in each teacher's calendar with the coach named. The visit looks only at the practice that was trained."
+          },
+          "why": {
+            "en": "Across 60 causal studies, coaching improved teachers' classroom practice and, by a smaller amount, student achievement.",
+            "cite": [
+              "kraft2018"
+            ]
+          }
+        },
+        {
+          "id": "t5",
+          "weight": 1,
+          "code": "EM",
+          "text": {
+            "en": "As capacity grows, decisions and leadership of the work are handed over to staff."
+          },
+          "fix": {
+            "en": "Name one teacher who now uses the practice well and hand them one decision, such as the content of the next session or coaching two colleagues. Agree how they will report back to you."
+          },
+          "why": {
+            "en": "School leadership has more influence on schools and students when it is widely distributed.",
+            "cite": [
+              "leithwood2008"
+            ]
+          }
+        },
+        {
+          "id": "t6",
+          "weight": 2,
+          "code": "M",
+          "text": {
+            "en": "Mistakes during practice are expected and discussed; coaching is about growth, not judgment."
+          },
+          "fix": {
+            "en": "Keep coaching notes out of appraisal records and tell staff that you do. Start each coaching talk with what the teacher tried and what they would change, and share one of your own attempts that went wrong."
+          },
+          "why": {
+            "en": "Teams that feel safe to take interpersonal risks learn more, and a team leader's coaching helps build that safety.",
+            "cite": [
+              "edmondson1999"
+            ]
+          },
+          "tags": [
+            "m"
+          ]
+        },
+        {
+          "id": "t7",
+          "weight": 3,
+          "code": "RD",
+          "text": {
+            "en": "Before the change is expected in classrooms, every staff member involved has shown they can do the practice, in class or in rehearsal; anyone not yet ready gets more support."
+          },
+          "fix": {
+            "en": "Keep a readiness list: each name, the practice, and where you saw it done. Anyone you haven't seen do it gets a coaching visit before the change is expected of them."
+          },
+          "why": {
+            "en": "Coaching in classrooms is what turns training into practice, and teachers' beliefs change after they see the practice work with their own students.",
+            "cite": [
+              "kraft2018",
+              "guskey2002"
+            ]
+          },
+          "tags": [
+            "ready"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RS",
+      "letter": "R",
+      "name": {
+        "en": "Resources"
+      },
+      "question": {
+        "en": "Does everyone have what the work needs, including time?"
+      },
+      "overview": {
+        "kicker": {
+          "en": "Stage 3 · support"
+        },
+        "points": [
+          {
+            "en": "TM · Owners confirm materials, tools and data before launch"
+          },
+          {
+            "en": "PT · Protected time, with something removed to make room"
+          },
+          {
+            "en": "OS · Barriers answered within a week; support as investment"
+          }
+        ]
+      },
+      "readings": {
+        "none": {
+          "en": "Staff are being asked to do the work without the time or tools for it. Put the time on the timetable first."
+        },
+        "low": {
+          "en": "Some support is there, but \"no time\" or \"no materials\" will still be the reason things slip. Remove one task to make room."
+        },
+        "mid": {
+          "en": "Resources mostly hold. Close the gaps so barriers get answered every time."
+        },
+        "full": {
+          "en": "Time, tools and support are in place, and nobody can blame the system when something slips."
+        }
+      },
+      "criteria": [
+        {
+          "id": "r2",
+          "weight": 3,
+          "code": "PT",
+          "text": {
+            "en": "Time for the work is on the timetable."
+          },
+          "fix": {
+            "en": "Put the planning, meeting or coaching time into the timetable with a day, a period and a room. Time that exists only as \"when you can\" is the first to go."
+          },
+          "why": {
+            "en": "Extended time was needed in the programs that worked, but time alone was not enough; how it was used mattered more.",
+            "cite": [
+              "timperley2007"
+            ]
+          },
+          "tags": [
+            "ready"
+          ]
+        },
+        {
+          "id": "r3",
+          "weight": 2,
+          "code": "PT",
+          "text": {
+            "en": "Something was removed to make room for the new work."
+          },
+          "fix": {
+            "en": "Name one task, meeting or report you will stop or cut back for the staff involved, and announce it at the same time as the goal."
+          },
+          "why": {
+            "en": "People tend to look for something to add and miss the option of taking something away, unless they are prompted to consider it.",
+            "cite": [
+              "adams2021"
+            ]
+          }
+        },
+        {
+          "id": "r5",
+          "weight": 2,
+          "code": "OS",
+          "text": {
+            "en": "Barriers raised by KPI owners are acted on within a week."
+          },
+          "fix": {
+            "en": "Keep a barrier log with three columns: barrier, who acts, by when. Get back to the owner on every item within a week, even when the answer is no."
+          },
+          "why": {
+            "en": "Small setbacks at work have a strong negative effect on motivation, so barriers left unanswered cost more than they seem to.",
+            "cite": [
+              "amabile2011"
+            ]
+          }
+        },
+        {
+          "id": "r6",
+          "weight": 1,
+          "code": "M",
+          "text": {
+            "en": "Support is offered as investment in people, not as supervision."
+          },
+          "fix": {
+            "en": "Open each check-in with \"What do you need from me?\" before you look at the data, and end it with one thing you will do for the owner."
+          },
+          "why": {
+            "en": "Lasting accountability comes from building staff capacity so they hold themselves and each other responsible, with outside checks in a supporting role.",
+            "cite": [
+              "fullan2015"
+            ]
+          },
+          "tags": [
+            "m"
+          ]
+        },
+        {
+          "id": "r7",
+          "weight": 3,
+          "code": "TM",
+          "text": {
+            "en": "Before launch, each owner confirmed they have the materials, tools and data the work needs; if a target is missed, the leader checks resources first, before judging people."
+          },
+          "fix": {
+            "en": "Ask each owner to sign one line before launch: \"I have the materials, tools, data and time this needs\", or to list what is missing. Check each item a week before launch. If a target is missed, reopen that line first."
+          },
+          "why": {
+            "en": "Matching resources to the priority teaching goals had a measurable effect on student outcomes, smaller than goal setting or leading teacher learning.",
+            "cite": [
+              "robinson2008"
+            ]
+          },
+          "tags": [
+            "ready"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "MM",
+      "letter": "M",
+      "name": {
+        "en": "Mindset and motivation"
+      },
+      "question": {
+        "en": "Do they believe they can, keep going through the dip, and make it last?"
+      },
+      "overview": {
+        "kicker": {
+          "en": "Stage 4 · drive"
+        },
+        "tag": {
+          "en": "Most important"
+        },
+        "key": true,
+        "points": [
+          {
+            "en": "GM · Early wins, then harder steps; expect the dip"
+          },
+          {
+            "en": "IM · A real say, and progress staff can see"
+          },
+          {
+            "en": "FB · Feedback dialogues; RC · specific recognition"
+          },
+          {
+            "en": "EB · Embed the change so it lasts"
+          }
+        ]
+      },
+      "readings": {
+        "none": {
+          "en": "Staff are doing the work, if at all, because they were told to. Start with setbacks: talk about one of your own at the next meeting."
+        },
+        "low": {
+          "en": "Some drive is there, but targets are safe or setbacks go unspoken. Stretch one target with its owner."
+        },
+        "mid": {
+          "en": "Staff mostly want this and believe they can do it. Give them more say in how, and show them their progress."
+        },
+        "full": {
+          "en": "Staff take on harder steps, hold their course through the dip, see the difference they make, and the change is built into routines."
+        }
+      },
+      "criteria": [
+        {
+          "id": "m8",
+          "weight": 3,
+          "code": "GM",
+          "text": {
+            "en": "Targets stretch staff beyond their last result, step by step: early challenges they can win, then harder ones, with setbacks treated as part of the climb."
+          },
+          "fix": {
+            "en": "Put each owner's target next to last year's result and agree one step higher. Set a first milestone most staff can reach within four weeks, celebrate it as evidence, then raise the bar."
+          },
+          "why": {
+            "en": "Belief in one's own ability grows most from experiences of success, and harder specific goals bring more effort, until people reach the limits of their ability.",
+            "cite": [
+              "bandura1977",
+              "locke2002"
+            ]
+          },
+          "tags": [
+            "ready"
+          ]
+        },
+        {
+          "id": "m2",
+          "weight": 2,
+          "code": "GM",
+          "text": {
+            "en": "Staff were told to expect an early dip; setbacks are discussed openly without blame, and the leader holds the course with extra coaching."
+          },
+          "fix": {
+            "en": "At launch, tell staff that results may dip in the first weeks and that this is normal. Add a standing item to team meetings, \"What didn't work and what we learned\", and go first. When results dip, add a coaching visit before you change the plan."
+          },
+          "why": {
+            "en": "Successful schools go through an implementation dip as they move forward, and teams that can discuss mistakes without fear learn more.",
+            "cite": [
+              "fullan2001",
+              "edmondson1999"
+            ]
+          }
+        },
+        {
+          "id": "m4",
+          "weight": 2,
+          "code": "IM",
+          "text": {
+            "en": "Staff have a real say in how the goal is reached."
+          },
+          "fix": {
+            "en": "Hold the goal and the KPI fixed, then let each owner choose the method and the first step. Ask for their plan instead of handing them yours."
+          },
+          "why": {
+            "en": "People are more self-motivated when their need for autonomy is supported, along with their needs for competence and connection.",
+            "cite": [
+              "deci2000"
+            ]
+          }
+        },
+        {
+          "id": "m5",
+          "weight": 2,
+          "code": "IM",
+          "text": {
+            "en": "Staff see their progress and its effect on students, and ownership grows from it: after the first milestone they speak of the change as \"we\", not \"they\"."
+          },
+          "fix": {
+            "en": "Send each owner the milestone data on the day it is collected, with one piece of student work that shows the change. After the first milestone, listen for the pronoun: \"we\" means ownership has taken root; \"they\" means go back to Clarity."
+          },
+          "why": {
+            "en": "Teachers' beliefs change after they see a practice work with their students, and small visible wins in meaningful work keep people going.",
+            "cite": [
+              "guskey2002",
+              "amabile2011"
+            ]
+          }
+        },
+        {
+          "id": "m7",
+          "weight": 2,
+          "code": "FB",
+          "text": {
+            "en": "Regular feedback dialogues track progress toward the goal; owners open with the evidence and their own next step."
+          },
+          "fix": {
+            "en": "Set this term's dialogue dates now, 15 minutes each, and protect them like a lesson. The owner opens: where we are, the evidence (data, student work), what I will do next. Hold back your suggestions until they have spoken."
+          },
+          "why": {
+            "en": "Goals work when people get feedback that shows their progress toward them, so they can adjust effort or strategy in time.",
+            "cite": [
+              "locke2002"
+            ]
+          }
+        },
+        {
+          "id": "m6",
+          "weight": 1,
+          "code": "RC",
+          "text": {
+            "en": "Progress is recognized specifically, naming the person, the practice and the effect on students, and praise goes to strategy and persistence, not talent."
+          },
+          "fix": {
+            "en": "Once a fortnight, recognize one person in a staff meeting or a short note: who, what they did, and what changed for students. Name the strategy or the persistence (\"You re-planned the unit after the first quiz\"), never \"You're a natural\"."
+          },
+          "why": {
+            "en": "Positive feedback raises people's interest in a task, while praise for ability makes people more fragile after a setback than praise for effort and strategy.",
+            "cite": [
+              "deci1999",
+              "mueller1998"
+            ]
+          }
+        },
+        {
+          "id": "m9",
+          "weight": 2,
+          "code": "EB",
+          "text": {
+            "en": "Once the change works, it is built into routines (policy, planning templates, induction of new staff, appraisal), so it lasts without the leader pushing."
+          },
+          "fix": {
+            "en": "When the final KPI is met, list the routines the change touches and update each one: the policy line, the planning template, the induction pack for new staff, the appraisal criteria. Check again a term later."
+          },
+          "why": {
+            "en": "Change moves through initiation and implementation to institutionalization; without that last phase it fades when attention moves on.",
+            "cite": [
+              "fullan2007"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "bands": [
+    {
+      "min": 0,
+      "name": {
+        "en": "Not yet set up for change"
+      },
+      "desc": {
+        "en": "The commitment, the skills or the support the change needs are mostly missing."
+      }
+    },
+    {
+      "min": 40,
+      "name": {
+        "en": "Partly set up"
+      },
+      "desc": {
+        "en": "Some conditions hold; others leave the team unclear, untrained or short of time."
+      }
+    },
+    {
+      "min": 65,
+      "name": {
+        "en": "Set up, with gaps"
+      },
+      "desc": {
+        "en": "Most conditions hold, with a few gaps that will slow some owners down."
+      }
+    },
+    {
+      "min": 85,
+      "name": {
+        "en": "Set up for the change"
+      },
+      "desc": {
+        "en": "Clear, trained, resourced and motivated: the team can make the change and keep it."
+      }
+    }
+  ],
+  "bandCap": {
+    "sectionBelow": 40,
+    "maxBand": 2
+  },
+  "priorities": {
+    "count": 3,
+    "freeMinWeight": 2,
+    "tasteMinWeight": 3,
+    "tasteShowFixes": 1
+  },
+  "nextLevel": {
+    "en": "All twenty-six look-fors are in place. Next challenge: ownership. Ask one KPI owner to run LeadCTRM on their own part of the change with their team, review their results with them in a month, and use QuadOwn for ownership and accountability."
+  },
+  "related": {
+    "title": {
+      "en": "Related work"
+    },
+    "paragraphs": [
+      {
+        "en": "LeadCTRM is my framework for leading change in a school. It builds on Gilbert (1978) and Mager and Pipe (1997) on finding the real cause of a performance gap, Locke and Latham (2002) on goal setting, Deci and Ryan (2000) on intrinsic motivation, Dweck (2006) on growth mindset, and Fullan (2001, 2007, 2008) on how change unfolds in schools. Knoster, Villa and Thousand (2000) describe a related model, in which vision, skills, incentives, resources and an action plan together produce change."
+      },
+      {
+        "en": "What LeadCTRM adds is four conditions a school leader can check in two orders (one to launch, one to diagnose), mindset as both a stage and a layer across the other three, eight foundations that say whether a team is ready for the change, and twenty-six look-fors with a priority order that tells a leader which gap to close first."
+      }
+    ],
+    "limitation": {
+      "en": "Much of the motivation and goal research comes from workplaces or laboratories (Locke and Latham; Karau and Williams; Deci and colleagues; Adams and colleagues; Amabile and Kramer; Edmondson), and the fixes apply it to school teams. Mueller and Dweck (1998), like much mindset research, studied children. Sims and colleagues (2021) found larger effects for training with all four elements, but the difference was not statistically significant. Leithwood and colleagues (2008) call the evidence for distributed leadership less direct than for their other claims. Robinson and colleagues (2008) base some effect sizes on few studies. Timperley and colleagues (2007) found that time on its own did not raise outcomes, so protected time has to be used well. Knoster's model is a practitioner framework that is widely used but not tested in controlled studies, and Fullan's points come from case research on school reform. Guskey (2002) describes a model of teacher change; other models show that belief and practice can also change together."
+    }
+  },
+  "references": [
+    {
+      "id": "adams2021",
+      "short": "Adams et al., 2021",
+      "apa": {
+        "en": "Adams, G. S., Converse, B. A., Hales, A. H., & Klotz, L. E. (2021). People systematically overlook subtractive changes. *Nature, 592*(7853), 258–261. https://doi.org/10.1038/s41586-021-03380-y"
+      }
+    },
+    {
+      "id": "amabile2011",
+      "short": "Amabile & Kramer, 2011",
+      "apa": {
+        "en": "Amabile, T. M., & Kramer, S. J. (2011). The power of small wins. *Harvard Business Review, 89*(5). https://hbr.org/2011/05/the-power-of-small-wins"
+      }
+    },
+    {
+      "id": "bandura1977",
+      "short": "Bandura, 1977",
+      "apa": {
+        "en": "Bandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. *Psychological Review, 84*(2), 191–215. https://doi.org/10.1037/0033-295X.84.2.191"
+      }
+    },
+    {
+      "id": "deci1999",
+      "short": "Deci et al., 1999",
+      "apa": {
+        "en": "Deci, E. L., Koestner, R., & Ryan, R. M. (1999). A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation. *Psychological Bulletin, 125*(6), 627–668. https://doi.org/10.1037/0033-2909.125.6.627"
+      }
+    },
+    {
+      "id": "deci2000",
+      "short": "Deci & Ryan, 2000",
+      "apa": {
+        "en": "Deci, E. L., & Ryan, R. M. (2000). The \"what\" and \"why\" of goal pursuits: Human needs and the self-determination of behavior. *Psychological Inquiry, 11*(4), 227–268. https://doi.org/10.1207/S15327965PLI1104_01"
+      }
+    },
+    {
+      "id": "dweck2006",
+      "short": "Dweck, 2006",
+      "apa": {
+        "en": "Dweck, C. S. (2006). *Mindset: The new psychology of success*. Random House."
+      }
+    },
+    {
+      "id": "edmondson1999",
+      "short": "Edmondson, 1999",
+      "apa": {
+        "en": "Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly, 44*(2), 350–383. https://doi.org/10.2307/2666999"
+      }
+    },
+    {
+      "id": "fullan2001",
+      "short": "Fullan, 2001",
+      "apa": {
+        "en": "Fullan, M. (2001). *Leading in a culture of change*. Jossey-Bass."
+      }
+    },
+    {
+      "id": "fullan2007",
+      "short": "Fullan, 2007",
+      "apa": {
+        "en": "Fullan, M. (2007). *The new meaning of educational change* (4th ed.). Teachers College Press."
+      }
+    },
+    {
+      "id": "fullan2008",
+      "short": "Fullan, 2008",
+      "apa": {
+        "en": "Fullan, M. (2008). *The six secrets of change: What the best leaders do to help their organizations survive and thrive*. Jossey-Bass."
+      }
+    },
+    {
+      "id": "fullan2015",
+      "short": "Fullan et al., 2015",
+      "apa": {
+        "en": "Fullan, M., Rincón-Gallardo, S., & Hargreaves, A. (2015). Professional capital as accountability. *Education Policy Analysis Archives, 23*(15). https://doi.org/10.14507/epaa.v23.1998"
+      }
+    },
+    {
+      "id": "gilbert1978",
+      "short": "Gilbert, 1978",
+      "apa": {
+        "en": "Gilbert, T. F. (1978). *Human competence: Engineering worthy performance*. McGraw-Hill."
+      }
+    },
+    {
+      "id": "guskey2002",
+      "short": "Guskey, 2002",
+      "apa": {
+        "en": "Guskey, T. R. (2002). Professional development and teacher change. *Teachers and Teaching, 8*(3), 381–391. https://doi.org/10.1080/135406002100000512"
+      }
+    },
+    {
+      "id": "karau1993",
+      "short": "Karau & Williams, 1993",
+      "apa": {
+        "en": "Karau, S. J., & Williams, K. D. (1993). Social loafing: A meta-analytic review and theoretical integration. *Journal of Personality and Social Psychology, 65*(4), 681–706. https://doi.org/10.1037/0022-3514.65.4.681"
+      }
+    },
+    {
+      "id": "knoster2000",
+      "short": "Knoster et al., 2000",
+      "apa": {
+        "en": "Knoster, T., Villa, R., & Thousand, J. (2000). A framework for thinking about systems change. In R. Villa & J. Thousand (Eds.), *Restructuring for caring and effective education: Piecing the puzzle together* (2nd ed., pp. 93–128). Paul H. Brookes."
+      }
+    },
+    {
+      "id": "kraft2018",
+      "short": "Kraft et al., 2018",
+      "apa": {
+        "en": "Kraft, M. A., Blazar, D., & Hogan, D. (2018). The effect of teacher coaching on instruction and achievement: A meta-analysis of the causal evidence. *Review of Educational Research, 88*(4), 547–588. https://doi.org/10.3102/0034654318759268"
+      }
+    },
+    {
+      "id": "leithwood2008",
+      "short": "Leithwood et al., 2008",
+      "apa": {
+        "en": "Leithwood, K., Harris, A., & Hopkins, D. (2008). Seven strong claims about successful school leadership. *School Leadership & Management, 28*(1), 27–42. https://doi.org/10.1080/13632430701800060"
+      }
+    },
+    {
+      "id": "locke2002",
+      "short": "Locke & Latham, 2002",
+      "apa": {
+        "en": "Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of goal setting and task motivation: A 35-year odyssey. *American Psychologist, 57*(9), 705–717. https://doi.org/10.1037/0003-066X.57.9.705"
+      }
+    },
+    {
+      "id": "mager1997",
+      "short": "Mager & Pipe, 1997",
+      "apa": {
+        "en": "Mager, R. F., & Pipe, P. (1997). *Analyzing performance problems: Or, you really oughta wanna* (3rd ed.). CEP Press."
+      }
+    },
+    {
+      "id": "mueller1998",
+      "short": "Mueller & Dweck, 1998",
+      "apa": {
+        "en": "Mueller, C. M., & Dweck, C. S. (1998). Praise for intelligence can undermine children's motivation and performance. *Journal of Personality and Social Psychology, 75*(1), 33–52. https://doi.org/10.1037/0022-3514.75.1.33"
+      }
+    },
+    {
+      "id": "robinson2008",
+      "short": "Robinson et al., 2008",
+      "apa": {
+        "en": "Robinson, V. M. J., Lloyd, C. A., & Rowe, K. J. (2008). The impact of leadership on student outcomes: An analysis of the differential effects of leadership types. *Educational Administration Quarterly, 44*(5), 635–674. https://doi.org/10.1177/0013161X08321509"
+      }
+    },
+    {
+      "id": "sims2021",
+      "short": "Sims et al., 2021",
+      "apa": {
+        "en": "Sims, S., Fletcher-Wood, H., O'Mara-Eves, A., Cottingham, S., Stansfield, C., Van Herwegen, J., & Anders, J. (2021). *What are the characteristics of effective teacher professional development? A systematic review and meta-analysis*. Education Endowment Foundation. https://educationendowmentfoundation.org.uk/education-evidence/evidence-reviews/teacher-professional-development-characteristics"
+      }
+    },
+    {
+      "id": "timperley2007",
+      "short": "Timperley et al., 2007",
+      "apa": {
+        "en": "Timperley, H., Wilson, A., Barrar, H., & Fung, I. (2007). *Teacher professional learning and development: Best evidence synthesis iteration*. Ministry of Education. https://www.educationcounts.govt.nz/publications/series/2515/15341"
+      }
+    }
+  ],
+  "about": {
+    "title": {
+      "en": "About Dr. A. Sattar Amri"
+    },
+    "alt": {
+      "en": "Dr. A. Sattar Amri"
+    },
+    "bio": {
+      "en": "Dr. A. Sattar Amri is the General Director of Al Rawabi Schools, Bahrain. He has worked in education for more than 30 years, as a teacher, head of department, school improvement partner and principal. He is a Professional Certified Trainer (PCT) with Canada Global Center and an Edexcel Certified Quality Consultant.\n\nHe created QuadLens, QuadFlow, KUD Lesson Design, LeadCTRM and QuadOwn. QuadFlow comes from his book Task Switching Dynamics. He also hosts Teacher's Lighthouse on YouTube."
+    }
+  },
+  "contact": {
+    "title": {
+      "en": "Bring LeadCTRM to your school"
+    },
+    "body": {
+      "en": "Workshops for senior and middle leaders, coaching on one live change, and support to set goals your teams measure and own."
+    },
+    "whatsapp": "97339414182",
+    "phoneDisplay": "+973 3941 4182",
+    "email": "sattar@sattaramri.com,a.sattar73@gmail.com"
+  },
+  "pdf": {
+    "title": {
+      "en": "The LeadCTRM checklist"
+    },
+    "subtitle": {
+      "en": "Use it to plan a change, diagnose one that is stalling, or reflect afterwards."
+    },
+    "lessonLine": {
+      "en": "Change / goal / leader / date:"
+    },
+    "tickHint": {
+      "en": "Tick what is in place. Leave a box blank if you can't show the evidence."
+    },
+    "reflectTitle": {
+      "en": "What to do next"
+    },
+    "reflectQs": [
+      {
+        "en": "First gap (check in the order C, R, T, M):"
+      },
+      {
+        "en": "Next action, owner and date:"
+      }
+    ],
+    "onlineLine": {
+      "en": "Get your top priority online: asattar73-mnm.github.io/leadctrm"
+    },
+    "credit": {
+      "en": "LeadCTRM framework by Dr. A. Sattar Amri · Teacher's Lighthouse · YouTube @TeachersLighthouseTV · sattar@sattaramri.com · a.sattar73@gmail.com · WhatsApp +973 3941 4182"
+    },
+    "rights": {
+      "en": "© Dr. A. Sattar Amri | All Rights Reserved. Free to use in your own school; not for resale."
+    },
+    "compact": true
+  },
+  "labels": {
+    "emailBtn": {
+      "en": "Email me"
+    },
+    "contactLine": {
+      "en": "WhatsApp {phone} · sattar@sattaramri.com · a.sattar73@gmail.com"
+    }
+  },
+  "extensions": {
+    "layers": [
+      {
+        "id": "mlayer",
+        "tag": "m",
+        "name": {
+          "en": "Mindset across C, T and R"
+        },
+        "capBelow": 40,
+        "capName": {
+          "en": "Mindset across C, T and R"
+        },
+        "readings": {
+          "none": {
+            "en": "The first three stages run without any attention to mindset. Start in Clarity: let the team help set the goal."
+          },
+          "low": {
+            "en": "Mindset shows up in one stage but not the others. Check that coaching feels like growth, not judgment."
+          },
+          "mid": {
+            "en": "Mindset runs through most of the system. Close the last gap so support feels like investment, not supervision."
+          },
+          "full": {
+            "en": "Mindset is built into the goal, the training and the support, not left to stage 4."
+          }
+        }
+      },
+      {
+        "id": "ready",
+        "tag": "ready",
+        "name": {
+          "en": "Ready for the change: the eight foundations"
+        },
+        "readings": {
+          "none": {
+            "en": "Not ready yet: none of the foundations is in place. Start with commitment and an impact goal before you launch."
+          },
+          "low": {
+            "en": "Not ready yet: close the missing foundations before you launch, or before you judge why the change stalled."
+          },
+          "mid": {
+            "en": "Not ready yet: one or two foundations are open. Close them before you launch, or before you judge why the change stalled."
+          },
+          "full": {
+            "en": "Ready for the change: all eight foundations are in place."
+          }
+        },
+        "capBelow": 100,
+        "capName": {
+          "en": "Readiness (the eight foundations)"
+        },
+        "capTo": 2
+      }
+    ]
+  }
+}

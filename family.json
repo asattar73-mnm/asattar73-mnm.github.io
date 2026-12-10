@@ -1,0 +1,11 @@
+{
+  "title": { "en": "One family of frameworks" },
+  "intro": { "en": "Three frameworks work at lesson level, from design to observation. LeadCTRM works at leadership level, and QuadOwn connects the two: leaders and teachers check the support and follow-up that build ownership." },
+  "tools": [
+    { "id": "kud", "url": "https://asattar73-mnm.github.io/kud/", "name": { "en": "KUD" }, "blurb": { "en": "Design the lesson from one objective" }, "audience": { "en": "For teachers" } },
+    { "id": "quadflow", "url": "https://asattar73-mnm.github.io/quadflow/", "name": { "en": "QuadFlow" }, "blurb": { "en": "Plan and run the lesson" }, "audience": { "en": "For teachers" } },
+    { "id": "quadlens", "url": "https://asattar73-mnm.github.io/quadlens/", "name": { "en": "QuadLens" }, "blurb": { "en": "Check the lesson through four lenses" }, "audience": { "en": "For teachers" } },
+    { "id": "leadctrm", "url": "https://asattar73-mnm.github.io/leadctrm/", "name": { "en": "LeadCTRM" }, "blurb": { "en": "Lead a team to a goal it owns" }, "audience": { "en": "For leaders" } },
+    { "id": "quadown", "url": "https://asattar73-mnm.github.io/quadown/", "name": { "en": "QuadOwn" }, "blurb": { "en": "Support plus accountability builds ownership" }, "audience": { "en": "For leaders and teachers" } }
+  ]
+}
