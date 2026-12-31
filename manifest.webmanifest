@@ -1,11 +1,11 @@
 {
-  "name": "Dr. A. Sattar Mustafa Amri",
-  "short_name": "Dr. Sattar Amri",
+  "name": "Abdessattar Mustafa Amri",
+  "short_name": "Abdessattar Amri",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0B1F3A",
-  "theme_color": "#0B1F3A",
+  "background_color": "#0E1B3D",
+  "theme_color": "#0E1B3D",
   "icons": [
     {
       "src": "icon-192.png",
